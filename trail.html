@@ -1,0 +1,120 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #fdfcfb, #e2d1c3);
+  background-attachment: fixed;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(90deg, #d4af37, #b8860b);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
+
+#priya {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-top: 120px;
+  font-family: 'Playfair Display', serif;
+  color: #333;
+}
+
+/* Card styling */
+.card {
+  width: 15vw;
+  height: 35vh;
+  background-color: goldenrod;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+  position: absolute;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(255, 215, 0, 0.8);
+}
+
+/* Card buttons */
+.card button {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: black;
+  color: white;
+  border-radius: 25px;
+  border: none;
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+  background-color: #333;
+}
+
+.card button a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Layout positions */
+.First {
+  top: 50vh;
+  left: 10vw;
+  background-image: url("https://c.ekstatic.net/ecl/photo-gallery/a380/first-class/dining/emirates-a380-first-class-dining-cheese-board-720x480.jpg");
+  background-size: cover;
+}
+
+.bussiness {
+  top: 50vh;
+  left: 42vw;
+  background-image: url("https://c.ekstatic.net/ecl/photo-gallery/b777/business-class/dining/emirates-b777-business-class-dining-arab-woman-360x240.jpg");
+  background-size: cover;
+}
+
+.economy {
+  top: 50vh;
+  left: 74vw;
+  background-image: url("https://th.bing.com/th?id=OIF.6Ez%2bw8JbfkVPbV8QIjShdw&w=241&h=181&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+  background-size: cover;
+}
+</style>
+
+<body>
+  <header>
+    <h1>EMIRATES ✈️</h1>
+    <h3>Welcome to Emirates Luxury Airlines</h3>
+    <h3>💺 Fasten your seatbelt • 🍽️ Order with calm • 🥂 Enjoy your flight</h3>
+  </header>
+
+  <h2 id="priya">Select Your Class and Encounter Your Food 🍛</h2>
+
+  <div class="card First">
+    <button><a href="first.html">🥇 FIRST CLASS 🍾</a></button>
+  </div>
+
+  <div class="card bussiness">
+    <button><a href="bussiness.html">🥈 BUSINESS CLASS 🥘</a></button>
+  </div>
+
+  <div class="card economy">
+    <button><a href="economy.html">🥉 ECONOMY CLASS 🍔</a></button>
+  </div>
+</body>
